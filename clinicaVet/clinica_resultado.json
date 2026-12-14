@@ -1,0 +1,97 @@
+{
+  "nombre": "Clínica Veterinaria Los Amigos",
+  "fechaCreacion": "2026-11-16",
+  "veterinarios": [
+    {
+      "nombre": "Dr. Cacu Koko",
+      "numeroId": "VET-01",
+      "especialidad": "Cirugía",
+      "pacientes": [
+        {
+          "id": "M-101",
+          "nombre": "Bati",
+          "tipo": "Perro",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        },
+        {
+          "id": "M-102",
+          "nombre": "Limon",
+          "tipo": "Gato",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Dra. Guadalupe Ingolotti",
+      "numeroId": "VET-02",
+      "especialidad": "Dermatología",
+      "pacientes": [
+        {
+          "id": "M-103",
+          "nombre": "Perro",
+          "tipo": "Chula",
+          "historialMedico": [],
+          "vacunasYMedicamentos": [
+            {
+              "tipo": "VACUNA ANUAL",
+              "nombre": "dudu",
+              "fecha": "17/07/2027",
+              "detalle": "17/07/2028"
+            }
+          ]
+        },
+        {
+          "id": "M-104",
+          "nombre": "Michi",
+          "tipo": "Gato",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        },
+        {
+          "id": "M-105",
+          "nombre": "Conejo",
+          "tipo": "Ave",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        },
+        {
+          "id": "M-106",
+          "nombre": "Hamster",
+          "tipo": "Perro",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        },
+        {
+          "id": "M-107",
+          "nombre": "Pez",
+          "tipo": "Perro",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        },
+        {
+          "id": "M-108",
+          "nombre": "Tortuga",
+          "tipo": "ave",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        },
+        {
+          "id": "M-109",
+          "nombre": "Loro",
+          "tipo": "Perro",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        },
+        {
+          "id": "M-110",
+          "nombre": "Caballo",
+          "tipo": "Gato",
+          "historialMedico": [],
+          "vacunasYMedicamentos": []
+        }
+      ]
+    }
+  ]
+}
